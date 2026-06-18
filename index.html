@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor Multimedia NoSQL en la Nube</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen font-sans p-4 md:p-8">
+
+  <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+    
+    <div class="lg:col-span-1 bg-white p-6 rounded-xl shadow-md h-fit">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800 border-b pb-2">Subir Elemento</h2>
+      
+      <form id="formMultimedia" class="space-y-4">
+        <div>
+          <label class="block font-semibold text-gray-700 text-sm mb-1">Título del Elemento:</label>
+          <input type="text" id="titulo" required placeholder="Ej. Atardecer en la Playa" class="w-full border p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+        </div>
+        
+        <div>
+          <label class="block font-semibold text-gray-700 text-sm mb-1">Descripción:</label>
+          <textarea id="descripcion" placeholder="Escribe una breve reseña..." class="w-full border p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm h-20"></textarea>
+        </div>
+
+        <div>
+          <label class="block font-semibold text-gray-700 text-sm mb-1">URL de la Imagen:</label>
+          <input type="url" id="imagenUrl" required placeholder="https://images.unsplash.com/..." class="w-full border p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+        </div>
+
+        <div>
+          <label class="block font-semibold text-gray-700 text-sm mb-1">URL del Audio:</label>
+          <input type="url" id="audioUrl" required placeholder="https://www.soundhelix.com/examples/mp3/..." class="w-full border p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+        </div>
+
+        <div>
+          <label class="block font-semibold text-gray-700 text-sm mb-1">Etiquetas (Separadas por comas):</label>
+          <input type="text" id="tags" placeholder="naturaleza, relax, instrumental" class="w-full border p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+        </div>
+
+        <button type="submit" class="w-full bg-blue-600 text-white px-4 py-2.5 rounded-lg font-bold hover:bg-blue-700 transition shadow">
+          🚀 Guardar en la Nube
+        </button>
+      </form>
+    </div>
+
+    <div class="lg:col-span-2 space-y-6">
+      <div class="bg-white p-4 rounded-xl shadow-md flex flex-col md:flex-row items-center justify-between gap-4">
+        <h3 class="text-xl font-bold text-gray-800 flex-shrink-0">🖼️ Galería Multimedia NoSQL</h3>
+        <input type="text" id="buscador" oninput="filtrarGaleria()" placeholder="🔍 Buscar por título o etiqueta..." class="w-full md:max-w-sm border p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+      </div>
+
+      <div id="galeria" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
