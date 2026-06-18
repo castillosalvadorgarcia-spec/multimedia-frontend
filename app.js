@@ -1,7 +1,6 @@
-// REEMPLAZA ESTA URL POR LA NUEVA URL QUE TE DÉ RENDER PARA ESTE PROYECTO MULTIMEDIA
-const API_URL = "https://tu-nuevo-proyecto-multimedia.onrender.com/api/multimedia";
 
-// READ: Obtener los elementos multimedia y dibujarlos como tarjetas responsivas
+const API_URL = "https://multimedia-backend-hlq7.onrender.com/api/multimedia";
+
 async function obtenerGaleria() {
   try {
     const res = await fetch(API_URL);
